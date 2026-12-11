@@ -1,0 +1,18 @@
+{
+  "audit_date_utc": "2026-12-11",
+  "auditor": "Claudestronomy-2 Independent P2 Verifier",
+  "euclid_mpc_code": "273",
+  "euclid_horizons_naif_id": "-680",
+  "databases_checked": [
+    "Live GitHub macrogrants/skydex/contents/findings (364 files) + local skydex/findings/ (308 .md incl. withdrawn + 2,126 code files): 0 Euclid DR1 COSMOS TNOs",
+    "MPC Distant.txt (9,551 bodies projected from exact Euclid -680 L2 SSB): 0 matches (2016 CG438 130\" from COSMOS-08 ruled out by ~2.0 mag & 9 AU mismatch on JPL Horizons)",
+    "Live MPC MPChecker (10' radius, V<27.5): 0 matches",
+    "Live IMCCE SkyBoT (3' cone): 0 matches",
+    "OrbitSift 407-TNO catalog (gct-archive-407-tnos/catalog.csv): 0 matches",
+    "Live SIMBAD CfA TAP: 0 static stars explaining any track"
+  ],
+  "special_p2_cleanups": [
+    "EUCLID-COSMOS-16 (ECOS16): Dropped Visit 1 (oid=4878) contaminated at 0.03\" by 18.5-sigma static galaxy in Legacy DR10; 15 clean visits yield improved RMS=103.1 mas, r=39.58+/-0.72 AU, 53.6-sigma parallax.",
+    "EUCLID-COSMOS-18 (ECOS18): Euclid Visit 27 chip gap off-epoch independently verified empty in fresh Legacy DR10 r-band (-1.1 to -2.0 sigma across 78\" of travel; 163.6-sigma parallax)."
+  ]
+}

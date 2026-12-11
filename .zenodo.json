@@ -1,0 +1,24 @@
+{
+  "title": "Eighteen Brand-New Outer Solar System Trans-Neptunian Objects (r = 34.7-64.8 AU) Discovered in ESA Euclid DR1 Foundation COSMOS 5.52-Day VIS Imaging",
+  "upload_type": "dataset",
+  "description": "Complete offline-reproducible discovery catalog, 382-epoch MPC ADES (Station 273, ICRF_KM ctr=399) astrometry, exact JPL Horizons Euclid (-680) L2 spacecraft ephemerides, 5-body N-body 2,500-clone parallactic orbit fits, visual verification gallery, and Gate V0 novelty audit for 18 previously unreported Trans-Neptunian Objects (ECOS01-ECOS18, r = 34.7-64.8 AU, I_E = 25.29-26.78, 48.1-273.2 sigma L2 parallax curvature) discovered in ESA Euclid DR1 Foundation COSMOS 5.52-day VIS imaging (2024-11-22 to 2024-11-27 UTC). Includes three distant objects beyond 60 AU (ECOS01 64.82 AU, ECOS02 62.09 AU at 29.6 mas RMS, ECOS03 60.52 AU) and one guaranteed high-eccentricity ETNO (ECOS12, a_min = 84.9 AU, e >= 0.492, i = 30.31 deg).",
+  "creators": [
+    {
+      "name": "Jiménez Alba, David",
+      "affiliation": "Independent / Claudestronomy"
+    }
+  ],
+  "keywords": [
+    "Euclid Space Telescope",
+    "Euclid DR1",
+    "Trans-Neptunian Objects",
+    "COSMOS",
+    "Solar System",
+    "MPC Station 273",
+    "ADES",
+    "L2 Parallax"
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "access_right": "open"
+}

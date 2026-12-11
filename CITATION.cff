@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this catalog, MPC ADES astrometry, or offline reproduction code, please cite this release."
+type: dataset
+title: "Eighteen Brand-New Outer Solar System Trans-Neptunian Objects (r = 34.7–64.8 AU) Discovered in ESA Euclid DR1 Foundation COSMOS 5.52-Day VIS Imaging"
+authors:
+  - family-names: "Jiménez Alba"
+    given-names: "David"
+    alias: "noemascope"
+date-released: "2026-12-11"
+version: "1.0.0"
+doi: "10.5281/zenodo.25100526"
+repository-code: "https://github.com/Belzedar94/euclid-dr1-cosmos-18-tnos"
+keywords:
+  - "Euclid Space Telescope"
+  - "Euclid DR1 Foundation"
+  - "Trans-Neptunian Objects"
+  - "Kuiper Belt"
+  - "Extreme Trans-Neptunian Objects"
+  - "COSMOS Field"
+  - "L2 Parallax"
+  - "MPC Station 273"
+  - "ADES"
+license: "MIT"

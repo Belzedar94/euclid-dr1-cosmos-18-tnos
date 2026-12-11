@@ -1,0 +1,1315 @@
+[
+  {
+    "id": "EUCLID-COSMOS-01",
+    "pointing": 3,
+    "n_vis": 16,
+    "comb_snr": 25.7,
+    "off_ctrl_snr": 0.3,
+    "I_E": 26.743,
+    "author_r_hel": 64.82,
+    "author_rms_mas": 104.6,
+    "indep_fit": {
+      "t0": 60638.85233,
+      "n_obs": 16,
+      "arc_days": 5.129,
+      "rms_nbody_mas": 104.6,
+      "rms_linear_mas": 974.3,
+      "parallax_dchi2": 2316.9,
+      "parallax_sigma": 48.1,
+      "r_hel_au": 64.82,
+      "r_hel_err_au": 1.34,
+      "r_hel_1sig": [
+        63.48,
+        66.19
+      ],
+      "v_tan_kms": 3.259,
+      "v_circ_kms": 3.702,
+      "v_esc_kms": 5.235,
+      "vtan_over_vesc": 0.623,
+      "is_bound_vr0": true,
+      "a_vr0_au": 52.92,
+      "q_vr0_au": 41.02,
+      "e_vr0": 0.2248,
+      "inc_deg": 18.4,
+      "bound_a_range": [
+        52.9,
+        278.5
+      ],
+      "bound_q_range": [
+        26.4,
+        41.0
+      ],
+      "bound_e_range": [
+        0.225,
+        0.905
+      ],
+      "bound_i_range": [
+        18.4,
+        18.4
+      ]
+    },
+    "leave_end_day_out": {
+      "drop_first_24h": {
+        "n_dropped": 3,
+        "r_hel_sub_au": 64.96,
+        "r_hel_sub_err": 2.61,
+        "blind_med_err_mas": 86.2,
+        "blind_max_err_mas": 118.5
+      },
+      "drop_last_24h": {
+        "n_dropped": 2,
+        "r_hel_sub_au": 64.6,
+        "r_hel_sub_err": 1.87,
+        "blind_med_err_mas": 148.6,
+        "blind_max_err_mas": 255.5
+      }
+    },
+    "distant_l2_match": null,
+    "distant_l2_nearest_arcsec": 1397.5,
+    "skydex_v0_known": true,
+    "skydex_v0_hits": [
+      {
+        "file": "jwst-cosmos-web-75-moving-object.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=1293.8\" (0.3594 deg) from (150.4807, 2.2555)"
+      }
+    ],
+    "orbitsift_known": false,
+    "simbad_static_2arcsec": 1,
+    "mpchecker_slow_4arcmin": [],
+    "fresh_lsdr10_clear": true
+  },
+  {
+    "id": "EUCLID-COSMOS-02",
+    "pointing": 1,
+    "n_vis": 27,
+    "comb_snr": 69.3,
+    "off_ctrl_snr": 0.1,
+    "I_E": 26.14,
+    "author_r_hel": 62.09,
+    "author_rms_mas": 29.6,
+    "indep_fit": {
+      "t0": 60639.26269,
+      "n_obs": 27,
+      "arc_days": 5.341,
+      "rms_nbody_mas": 29.6,
+      "rms_linear_mas": 1156.5,
+      "parallax_dchi2": 74642.3,
+      "parallax_sigma": 273.2,
+      "r_hel_au": 62.09,
+      "r_hel_err_au": 0.23,
+      "r_hel_1sig": [
+        61.86,
+        62.32
+      ],
+      "v_tan_kms": 3.587,
+      "v_circ_kms": 3.782,
+      "v_esc_kms": 5.349,
+      "vtan_over_vesc": 0.671,
+      "is_bound_vr0": true,
+      "a_vr0_au": 56.41,
+      "q_vr0_au": 50.74,
+      "e_vr0": 0.1006,
+      "inc_deg": 32.55,
+      "bound_a_range": [
+        56.4,
+        296.9
+      ],
+      "bound_q_range": [
+        29.4,
+        50.7
+      ],
+      "bound_e_range": [
+        0.101,
+        0.901
+      ],
+      "bound_i_range": [
+        32.5,
+        32.5
+      ]
+    },
+    "leave_end_day_out": {
+      "drop_first_24h": {
+        "n_dropped": 5,
+        "r_hel_sub_au": 62.1,
+        "r_hel_sub_err": 0.36,
+        "blind_med_err_mas": 42.1,
+        "blind_max_err_mas": 58.5
+      },
+      "drop_last_24h": {
+        "n_dropped": 5,
+        "r_hel_sub_au": 62.02,
+        "r_hel_sub_err": 0.4,
+        "blind_med_err_mas": 27.4,
+        "blind_max_err_mas": 35.8
+      }
+    },
+    "distant_l2_match": null,
+    "distant_l2_nearest_arcsec": 1333.0,
+    "skydex_v0_known": false,
+    "skydex_v0_hits": [],
+    "orbitsift_known": false,
+    "simbad_static_2arcsec": 0,
+    "mpchecker_slow_4arcmin": [],
+    "fresh_lsdr10_clear": true
+  },
+  {
+    "id": "EUCLID-COSMOS-03",
+    "pointing": 2,
+    "n_vis": 25,
+    "comb_snr": 53.3,
+    "off_ctrl_snr": 1.4,
+    "I_E": 26.463,
+    "author_r_hel": 60.52,
+    "author_rms_mas": 91.6,
+    "indep_fit": {
+      "t0": 60639.31398,
+      "n_obs": 25,
+      "arc_days": 5.123,
+      "rms_nbody_mas": 91.6,
+      "rms_linear_mas": 1095.8,
+      "parallax_dchi2": 6400.3,
+      "parallax_sigma": 80.0,
+      "r_hel_au": 60.52,
+      "r_hel_err_au": 0.75,
+      "r_hel_1sig": [
+        59.77,
+        61.29
+      ],
+      "v_tan_kms": 3.653,
+      "v_circ_kms": 3.831,
+      "v_esc_kms": 5.418,
+      "vtan_over_vesc": 0.674,
+      "is_bound_vr0": true,
+      "a_vr0_au": 55.49,
+      "q_vr0_au": 50.45,
+      "e_vr0": 0.0908,
+      "inc_deg": 11.76,
+      "bound_a_range": [
+        55.5,
+        292.0
+      ],
+      "bound_q_range": [
+        28.9,
+        50.5
+      ],
+      "bound_e_range": [
+        0.091,
+        0.901
+      ],
+      "bound_i_range": [
+        11.8,
+        11.8
+      ]
+    },
+    "leave_end_day_out": {
+      "drop_first_24h": {
+        "n_dropped": 5,
+        "r_hel_sub_au": 59.56,
+        "r_hel_sub_err": 1.23,
+        "blind_med_err_mas": 105.3,
+        "blind_max_err_mas": 253.0
+      },
+      "drop_last_24h": {
+        "n_dropped": 5,
+        "r_hel_sub_au": 60.94,
+        "r_hel_sub_err": 1.49,
+        "blind_med_err_mas": 53.5,
+        "blind_max_err_mas": 101.5
+      }
+    },
+    "distant_l2_match": null,
+    "distant_l2_nearest_arcsec": 995.5,
+    "skydex_v0_known": false,
+    "skydex_v0_hits": [],
+    "orbitsift_known": false,
+    "simbad_static_2arcsec": 0,
+    "mpchecker_slow_4arcmin": [],
+    "fresh_lsdr10_clear": true
+  },
+  {
+    "id": "EUCLID-COSMOS-04",
+    "pointing": 0,
+    "n_vis": 20,
+    "comb_snr": 34.7,
+    "off_ctrl_snr": -0.2,
+    "I_E": 26.594,
+    "author_r_hel": 53.5,
+    "author_rms_mas": 130.7,
+    "indep_fit": {
+      "t0": 60639.5191,
+      "n_obs": 20,
+      "arc_days": 5.335,
+      "rms_nbody_mas": 130.8,
+      "rms_linear_mas": 1316.1,
+      "parallax_dchi2": 3511.1,
+      "parallax_sigma": 59.3,
+      "r_hel_au": 53.5,
+      "r_hel_err_au": 0.9,
+      "r_hel_1sig": [
+        52.6,
+        54.42
+      ],
+      "v_tan_kms": 3.822,
+      "v_circ_kms": 4.075,
+      "v_esc_kms": 5.763,
+      "vtan_over_vesc": 0.663,
+      "is_bound_vr0": true,
+      "a_vr0_au": 47.76,
+      "q_vr0_au": 42.03,
+      "e_vr0": 0.1201,
+      "inc_deg": 30.14,
+      "bound_a_range": [
+        47.8,
+        251.4
+      ],
+      "bound_q_range": [
+        24.8,
+        42.0
+      ],
+      "bound_e_range": [
+        0.12,
+        0.902
+      ],
+      "bound_i_range": [
+        30.1,
+        30.1
+      ]
+    },
+    "leave_end_day_out": {
+      "drop_first_24h": {
+        "n_dropped": 3,
+        "r_hel_sub_au": 53.57,
+        "r_hel_sub_err": 1.53,
+        "blind_med_err_mas": 139.2,
+        "blind_max_err_mas": 158.9
+      },
+      "drop_last_24h": {
+        "n_dropped": 5,
+        "r_hel_sub_au": 53.94,
+        "r_hel_sub_err": 1.4,
+        "blind_med_err_mas": 104.7,
+        "blind_max_err_mas": 330.8
+      }
+    },
+    "distant_l2_match": null,
+    "distant_l2_nearest_arcsec": 1508.9,
+    "skydex_v0_known": true,
+    "skydex_v0_hits": [
+      {
+        "file": "decam-cosmos-kbo1.md",
+        "status": "unknown",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=1379.7\" (0.3832 deg) from (149.9992, 2.0458)"
+      },
+      {
+        "file": "roman-743841-jump-trail.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=1779.0\" (0.4942 deg) from (149.9300, 2.2146)"
+      }
+    ],
+    "orbitsift_known": false,
+    "simbad_static_2arcsec": 0,
+    "mpchecker_slow_4arcmin": [],
+    "fresh_lsdr10_clear": true
+  },
+  {
+    "id": "EUCLID-COSMOS-05",
+    "pointing": 3,
+    "n_vis": 17,
+    "comb_snr": 36.9,
+    "off_ctrl_snr": 1.5,
+    "I_E": 26.474,
+    "author_r_hel": 54.22,
+    "author_rms_mas": 88.7,
+    "indep_fit": {
+      "t0": 60639.16008,
+      "n_obs": 17,
+      "arc_days": 5.129,
+      "rms_nbody_mas": 88.7,
+      "rms_linear_mas": 1272.0,
+      "parallax_dchi2": 5938.1,
+      "parallax_sigma": 77.1,
+      "r_hel_au": 54.22,
+      "r_hel_err_au": 0.7,
+      "r_hel_1sig": [
+        53.52,
+        54.93
+      ],
+      "v_tan_kms": 3.616,
+      "v_circ_kms": 4.048,
+      "v_esc_kms": 5.724,
+      "vtan_over_vesc": 0.632,
+      "is_bound_vr0": true,
+      "a_vr0_au": 45.11,
+      "q_vr0_au": 35.99,
+      "e_vr0": 0.2021,
+      "inc_deg": 9.97,
+      "bound_a_range": [
+        45.1,
+        237.4
+      ],
+      "bound_q_range": [
+        22.7,
+        36.0
+      ],
+      "bound_e_range": [
+        0.202,
+        0.904
+      ],
+      "bound_i_range": [
+        10.0,
+        10.0
+      ]
+    },
+    "leave_end_day_out": {},
+    "distant_l2_match": null,
+    "distant_l2_nearest_arcsec": 1040.2,
+    "skydex_v0_known": true,
+    "skydex_v0_hits": [
+      {
+        "file": "decam-cosmos-kbo1.md",
+        "status": "unknown",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=787.7\" (0.2188 deg) from (149.9992, 2.0458)"
+      },
+      {
+        "file": "roman-743841-jump-trail.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=1424.8\" (0.3958 deg) from (149.9300, 2.2146)"
+      }
+    ],
+    "orbitsift_known": false,
+    "simbad_static_2arcsec": 0,
+    "mpchecker_slow_4arcmin": [],
+    "fresh_lsdr10_clear": null
+  },
+  {
+    "id": "EUCLID-COSMOS-06",
+    "pointing": 0,
+    "n_vis": 24,
+    "comb_snr": 47.7,
+    "off_ctrl_snr": -1.2,
+    "I_E": 26.466,
+    "author_r_hel": 52.66,
+    "author_rms_mas": 160.1,
+    "indep_fit": {
+      "t0": 60638.90359,
+      "n_obs": 24,
+      "arc_days": 5.335,
+      "rms_nbody_mas": 160.1,
+      "rms_linear_mas": 1403.8,
+      "parallax_dchi2": 3261.9,
+      "parallax_sigma": 57.1,
+      "r_hel_au": 52.65,
+      "r_hel_err_au": 0.91,
+      "r_hel_1sig": [
+        51.74,
+        53.59
+      ],
+      "v_tan_kms": 4.004,
+      "v_circ_kms": 4.107,
+      "v_esc_kms": 5.809,
+      "vtan_over_vesc": 0.689,
+      "is_bound_vr0": true,
+      "a_vr0_au": 50.16,
+      "q_vr0_au": 47.66,
+      "e_vr0": 0.0498,
+      "inc_deg": 11.01,
+      "bound_a_range": [
+        50.2,
+        264.0
+      ],
+      "bound_q_range": [
+        26.3,
+        47.7
+      ],
+      "bound_e_range": [
+        0.05,
+        0.9
+      ],
+      "bound_i_range": [
+        11.0,
+        11.0
+      ]
+    },
+    "leave_end_day_out": {},
+    "distant_l2_match": null,
+    "distant_l2_nearest_arcsec": 1684.8,
+    "skydex_v0_known": true,
+    "skydex_v0_hits": [
+      {
+        "file": "roman-743841-jump-trail.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=1680.1\" (0.4667 deg) from (149.9300, 2.2146)"
+      }
+    ],
+    "orbitsift_known": false,
+    "simbad_static_2arcsec": 1,
+    "mpchecker_slow_4arcmin": [],
+    "fresh_lsdr10_clear": null
+  },
+  {
+    "id": "EUCLID-COSMOS-07",
+    "pointing": 2,
+    "n_vis": 25,
+    "comb_snr": 56.1,
+    "off_ctrl_snr": -0.1,
+    "I_E": 26.093,
+    "author_r_hel": 49.95,
+    "author_rms_mas": 89.3,
+    "indep_fit": {
+      "t0": 60639.51916,
+      "n_obs": 25,
+      "arc_days": 5.129,
+      "rms_nbody_mas": 89.3,
+      "rms_linear_mas": 1342.9,
+      "parallax_dchi2": 10127.1,
+      "parallax_sigma": 100.6,
+      "r_hel_au": 49.95,
+      "r_hel_err_au": 0.49,
+      "r_hel_1sig": [
+        49.46,
+        50.46
+      ],
+      "v_tan_kms": 4.261,
+      "v_circ_kms": 4.217,
+      "v_esc_kms": 5.964,
+      "vtan_over_vesc": 0.714,
+      "is_bound_vr0": true,
+      "a_vr0_au": 51.02,
+      "q_vr0_au": 49.95,
+      "e_vr0": 0.021,
+      "inc_deg": 21.22,
+      "bound_a_range": [
+        51.0,
+        268.5
+      ],
+      "bound_q_range": [
+        26.8,
+        50.0
+      ],
+      "bound_e_range": [
+        0.021,
+        0.9
+      ],
+      "bound_i_range": [
+        21.2,
+        21.2
+      ]
+    },
+    "leave_end_day_out": {
+      "drop_first_24h": {
+        "n_dropped": 5,
+        "r_hel_sub_au": 50.64,
+        "r_hel_sub_err": 0.8,
+        "blind_med_err_mas": 173.7,
+        "blind_max_err_mas": 191.0
+      },
+      "drop_last_24h": {
+        "n_dropped": 5,
+        "r_hel_sub_au": 48.8,
+        "r_hel_sub_err": 0.87,
+        "blind_med_err_mas": 128.1,
+        "blind_max_err_mas": 214.4
+      }
+    },
+    "distant_l2_match": null,
+    "distant_l2_nearest_arcsec": 1311.3,
+    "skydex_v0_known": true,
+    "skydex_v0_hits": [
+      {
+        "file": "jwst-cosmos-web-75-moving-object.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=1273.3\" (0.3537 deg) from (150.4807, 2.2555)"
+      }
+    ],
+    "orbitsift_known": false,
+    "simbad_static_2arcsec": 0,
+    "mpchecker_slow_4arcmin": [],
+    "fresh_lsdr10_clear": true
+  },
+  {
+    "id": "EUCLID-COSMOS-08",
+    "pointing": 3,
+    "n_vis": 19,
+    "comb_snr": 33.9,
+    "off_ctrl_snr": 0.1,
+    "I_E": 26.784,
+    "author_r_hel": 52.65,
+    "author_rms_mas": 70.4,
+    "indep_fit": {
+      "t0": 60639.57042,
+      "n_obs": 19,
+      "arc_days": 4.924,
+      "rms_nbody_mas": 70.4,
+      "rms_linear_mas": 1232.9,
+      "parallax_dchi2": 10084.7,
+      "parallax_sigma": 100.4,
+      "r_hel_au": 52.65,
+      "r_hel_err_au": 0.52,
+      "r_hel_1sig": [
+        52.13,
+        53.18
+      ],
+      "v_tan_kms": 3.936,
+      "v_circ_kms": 4.108,
+      "v_esc_kms": 5.809,
+      "vtan_over_vesc": 0.678,
+      "is_bound_vr0": true,
+      "a_vr0_au": 48.67,
+      "q_vr0_au": 44.68,
+      "e_vr0": 0.0819,
+      "inc_deg": 22.57,
+      "bound_a_range": [
+        48.7,
+        256.1
+      ],
+      "bound_q_range": [
+        25.4,
+        44.7
+      ],
+      "bound_e_range": [
+        0.082,
+        0.901
+      ],
+      "bound_i_range": [
+        22.6,
+        22.6
+      ]
+    },
+    "leave_end_day_out": {},
+    "distant_l2_match": null,
+    "distant_l2_nearest_arcsec": 129.9,
+    "skydex_v0_known": false,
+    "skydex_v0_hits": [],
+    "orbitsift_known": false,
+    "simbad_static_2arcsec": 0,
+    "mpchecker_slow_4arcmin": [
+      {
+        "sep_arcsec": 156.5,
+        "mot_ashr": 0.0,
+        "line": "2016 CG438      10 00 27.5 +01 33 19  25.0   1.4W   2.2N     0+     0-   22d  TNO : Very desira"
+      }
+    ],
+    "fresh_lsdr10_clear": null
+  },
+  {
+    "id": "EUCLID-COSMOS-09",
+    "pointing": 0,
+    "n_vis": 22,
+    "comb_snr": 65.5,
+    "off_ctrl_snr": -1.8,
+    "I_E": 25.369,
+    "author_r_hel": 49.44,
+    "author_rms_mas": 57.6,
+    "indep_fit": {
+      "t0": 60638.90359,
+      "n_obs": 22,
+      "arc_days": 5.129,
+      "rms_nbody_mas": 57.6,
+      "rms_linear_mas": 1402.4,
+      "parallax_dchi2": 23083.2,
+      "parallax_sigma": 151.9,
+      "r_hel_au": 49.44,
+      "r_hel_err_au": 0.32,
+      "r_hel_1sig": [
+        49.12,
+        49.77
+      ],
+      "v_tan_kms": 3.923,
+      "v_circ_kms": 4.239,
+      "v_esc_kms": 5.995,
+      "vtan_over_vesc": 0.654,
+      "is_bound_vr0": true,
+      "a_vr0_au": 43.24,
+      "q_vr0_au": 37.04,
+      "e_vr0": 0.1434,
+      "inc_deg": 12.76,
+      "bound_a_range": [
+        43.2,
+        227.6
+      ],
+      "bound_q_range": [
+        22.3,
+        37.0
+      ],
+      "bound_e_range": [
+        0.143,
+        0.902
+      ],
+      "bound_i_range": [
+        12.8,
+        12.8
+      ]
+    },
+    "leave_end_day_out": {},
+    "distant_l2_match": null,
+    "distant_l2_nearest_arcsec": 1079.2,
+    "skydex_v0_known": false,
+    "skydex_v0_hits": [],
+    "orbitsift_known": false,
+    "simbad_static_2arcsec": 0,
+    "mpchecker_slow_4arcmin": [],
+    "fresh_lsdr10_clear": null
+  },
+  {
+    "id": "EUCLID-COSMOS-10",
+    "pointing": 0,
+    "n_vis": 27,
+    "comb_snr": 83.0,
+    "off_ctrl_snr": 0.7,
+    "I_E": 25.359,
+    "author_r_hel": 46.34,
+    "author_rms_mas": 89.5,
+    "indep_fit": {
+      "t0": 60639.21133,
+      "n_obs": 27,
+      "arc_days": 5.335,
+      "rms_nbody_mas": 89.5,
+      "rms_linear_mas": 1548.3,
+      "parallax_dchi2": 14603.0,
+      "parallax_sigma": 120.8,
+      "r_hel_au": 46.34,
+      "r_hel_err_au": 0.38,
+      "r_hel_1sig": [
+        45.96,
+        46.73
+      ],
+      "v_tan_kms": 4.305,
+      "v_circ_kms": 4.378,
+      "v_esc_kms": 6.192,
+      "vtan_over_vesc": 0.695,
+      "is_bound_vr0": true,
+      "a_vr0_au": 44.85,
+      "q_vr0_au": 43.35,
+      "e_vr0": 0.0333,
+      "inc_deg": 10.53,
+      "bound_a_range": [
+        44.8,
+        236.0
+      ],
+      "bound_q_range": [
+        23.6,
+        43.4
+      ],
+      "bound_e_range": [
+        0.033,
+        0.9
+      ],
+      "bound_i_range": [
+        10.5,
+        10.5
+      ]
+    },
+    "leave_end_day_out": {},
+    "distant_l2_match": null,
+    "distant_l2_nearest_arcsec": 1877.8,
+    "skydex_v0_known": true,
+    "skydex_v0_hits": [
+      {
+        "file": "decam-cosmos-kbo1.md",
+        "status": "unknown",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=112.8\" (0.0313 deg) from (149.9992, 2.0458)"
+      },
+      {
+        "file": "jwst-cosmos-web-47-moving-object.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=1160.0\" (0.3222 deg) from (149.9737, 2.3930)"
+      },
+      {
+        "file": "jwst-cosmos-web-75-moving-object.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=1763.0\" (0.4897 deg) from (150.4807, 2.2555)"
+      },
+      {
+        "file": "roman-743841-jump-trail.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=608.3\" (0.1690 deg) from (149.9300, 2.2146)"
+      }
+    ],
+    "orbitsift_known": false,
+    "simbad_static_2arcsec": 0,
+    "mpchecker_slow_4arcmin": [],
+    "fresh_lsdr10_clear": null
+  },
+  {
+    "id": "EUCLID-COSMOS-11",
+    "pointing": 1,
+    "n_vis": 26,
+    "comb_snr": 120.0,
+    "off_ctrl_snr": -1.0,
+    "I_E": 25.45,
+    "author_r_hel": 46.28,
+    "author_rms_mas": 81.6,
+    "indep_fit": {
+      "t0": 60639.16011,
+      "n_obs": 26,
+      "arc_days": 5.341,
+      "rms_nbody_mas": 81.6,
+      "rms_linear_mas": 1574.3,
+      "parallax_dchi2": 17465.6,
+      "parallax_sigma": 132.2,
+      "r_hel_au": 46.28,
+      "r_hel_err_au": 0.35,
+      "r_hel_1sig": [
+        45.93,
+        46.63
+      ],
+      "v_tan_kms": 4.173,
+      "v_circ_kms": 4.381,
+      "v_esc_kms": 6.196,
+      "vtan_over_vesc": 0.674,
+      "is_bound_vr0": true,
+      "a_vr0_au": 42.35,
+      "q_vr0_au": 38.43,
+      "e_vr0": 0.0927,
+      "inc_deg": 23.24,
+      "bound_a_range": [
+        42.4,
+        222.9
+      ],
+      "bound_q_range": [
+        22.1,
+        38.4
+      ],
+      "bound_e_range": [
+        0.093,
+        0.901
+      ],
+      "bound_i_range": [
+        23.2,
+        23.2
+      ]
+    },
+    "leave_end_day_out": {},
+    "distant_l2_match": null,
+    "distant_l2_nearest_arcsec": 783.7,
+    "skydex_v0_known": true,
+    "skydex_v0_hits": [
+      {
+        "file": "jwst-cosmos-web-47-moving-object.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=1222.6\" (0.3396 deg) from (149.9737, 2.3930)"
+      },
+      {
+        "file": "roman-743841-jump-trail.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=1671.2\" (0.4642 deg) from (149.9300, 2.2146)"
+      }
+    ],
+    "orbitsift_known": false,
+    "simbad_static_2arcsec": 1,
+    "mpchecker_slow_4arcmin": [],
+    "fresh_lsdr10_clear": null
+  },
+  {
+    "id": "EUCLID-COSMOS-12",
+    "pointing": 3,
+    "n_vis": 27,
+    "comb_snr": 126.5,
+    "off_ctrl_snr": -0.9,
+    "I_E": 25.701,
+    "author_r_hel": 43.14,
+    "author_rms_mas": 79.7,
+    "indep_fit": {
+      "t0": 60639.36525,
+      "n_obs": 27,
+      "arc_days": 5.335,
+      "rms_nbody_mas": 79.7,
+      "rms_linear_mas": 1658.8,
+      "parallax_dchi2": 21153.8,
+      "parallax_sigma": 145.4,
+      "r_hel_au": 43.14,
+      "r_hel_err_au": 0.29,
+      "r_hel_1sig": [
+        42.84,
+        43.44
+      ],
+      "v_tan_kms": 5.543,
+      "v_circ_kms": 4.538,
+      "v_esc_kms": 6.417,
+      "vtan_over_vesc": 0.864,
+      "is_bound_vr0": true,
+      "a_vr0_au": 84.95,
+      "q_vr0_au": 43.14,
+      "e_vr0": 0.4921,
+      "inc_deg": 30.31,
+      "bound_a_range": [
+        84.9,
+        447.1
+      ],
+      "bound_q_range": [
+        33.4,
+        43.1
+      ],
+      "bound_e_range": [
+        0.492,
+        0.925
+      ],
+      "bound_i_range": [
+        30.3,
+        30.3
+      ]
+    },
+    "leave_end_day_out": {
+      "drop_first_24h": {
+        "n_dropped": 5,
+        "r_hel_sub_au": 42.9,
+        "r_hel_sub_err": 0.52,
+        "blind_med_err_mas": 82.4,
+        "blind_max_err_mas": 150.2
+      },
+      "drop_last_24h": {
+        "n_dropped": 5,
+        "r_hel_sub_au": 42.93,
+        "r_hel_sub_err": 0.52,
+        "blind_med_err_mas": 47.1,
+        "blind_max_err_mas": 163.7
+      }
+    },
+    "distant_l2_match": null,
+    "distant_l2_nearest_arcsec": 1012.4,
+    "skydex_v0_known": false,
+    "skydex_v0_hits": [],
+    "orbitsift_known": false,
+    "simbad_static_2arcsec": 0,
+    "mpchecker_slow_4arcmin": [],
+    "fresh_lsdr10_clear": true
+  },
+  {
+    "id": "EUCLID-COSMOS-13",
+    "pointing": 0,
+    "n_vis": 22,
+    "comb_snr": 78.4,
+    "off_ctrl_snr": -0.4,
+    "I_E": 25.291,
+    "author_r_hel": 40.59,
+    "author_rms_mas": 82.9,
+    "indep_fit": {
+      "t0": 60638.90359,
+      "n_obs": 22,
+      "arc_days": 5.335,
+      "rms_nbody_mas": 82.9,
+      "rms_linear_mas": 1793.9,
+      "parallax_dchi2": 18243.4,
+      "parallax_sigma": 135.1,
+      "r_hel_au": 40.59,
+      "r_hel_err_au": 0.3,
+      "r_hel_1sig": [
+        40.29,
+        40.89
+      ],
+      "v_tan_kms": 4.685,
+      "v_circ_kms": 4.678,
+      "v_esc_kms": 6.616,
+      "vtan_over_vesc": 0.708,
+      "is_bound_vr0": true,
+      "a_vr0_au": 40.7,
+      "q_vr0_au": 40.59,
+      "e_vr0": 0.0027,
+      "inc_deg": 10.98,
+      "bound_a_range": [
+        40.7,
+        214.2
+      ],
+      "bound_q_range": [
+        21.4,
+        40.6
+      ],
+      "bound_e_range": [
+        0.003,
+        0.9
+      ],
+      "bound_i_range": [
+        11.0,
+        11.0
+      ]
+    },
+    "leave_end_day_out": {},
+    "distant_l2_match": null,
+    "distant_l2_nearest_arcsec": 1852.3,
+    "skydex_v0_known": false,
+    "skydex_v0_hits": [],
+    "orbitsift_known": false,
+    "simbad_static_2arcsec": 0,
+    "mpchecker_slow_4arcmin": [],
+    "fresh_lsdr10_clear": null
+  },
+  {
+    "id": "EUCLID-COSMOS-14",
+    "pointing": 0,
+    "n_vis": 22,
+    "comb_snr": 67.0,
+    "off_ctrl_snr": -1.4,
+    "I_E": 25.798,
+    "author_r_hel": 40.51,
+    "author_rms_mas": 67.8,
+    "indep_fit": {
+      "t0": 60639.5191,
+      "n_obs": 22,
+      "arc_days": 5.129,
+      "rms_nbody_mas": 67.8,
+      "rms_linear_mas": 1643.7,
+      "parallax_dchi2": 22891.9,
+      "parallax_sigma": 151.3,
+      "r_hel_au": 40.51,
+      "r_hel_err_au": 0.27,
+      "r_hel_1sig": [
+        40.24,
+        40.77
+      ],
+      "v_tan_kms": 4.763,
+      "v_circ_kms": 4.683,
+      "v_esc_kms": 6.623,
+      "vtan_over_vesc": 0.719,
+      "is_bound_vr0": true,
+      "a_vr0_au": 41.95,
+      "q_vr0_au": 40.51,
+      "e_vr0": 0.0343,
+      "inc_deg": 13.34,
+      "bound_a_range": [
+        41.9,
+        220.8
+      ],
+      "bound_q_range": [
+        22.1,
+        40.5
+      ],
+      "bound_e_range": [
+        0.034,
+        0.9
+      ],
+      "bound_i_range": [
+        13.3,
+        13.3
+      ]
+    },
+    "leave_end_day_out": {},
+    "distant_l2_match": null,
+    "distant_l2_nearest_arcsec": 1062.8,
+    "skydex_v0_known": false,
+    "skydex_v0_hits": [],
+    "orbitsift_known": false,
+    "simbad_static_2arcsec": 0,
+    "mpchecker_slow_4arcmin": [],
+    "fresh_lsdr10_clear": null
+  },
+  {
+    "id": "EUCLID-COSMOS-15",
+    "pointing": 2,
+    "n_vis": 13,
+    "comb_snr": 27.2,
+    "off_ctrl_snr": -1.0,
+    "I_E": 26.531,
+    "author_r_hel": 39.18,
+    "author_rms_mas": 57.1,
+    "indep_fit": {
+      "t0": 60640.75021,
+      "n_obs": 13,
+      "arc_days": 5.335,
+      "rms_nbody_mas": 57.1,
+      "rms_linear_mas": 1781.5,
+      "parallax_dchi2": 20414.3,
+      "parallax_sigma": 142.9,
+      "r_hel_au": 39.19,
+      "r_hel_err_au": 0.27,
+      "r_hel_1sig": [
+        38.91,
+        39.46
+      ],
+      "v_tan_kms": 4.857,
+      "v_circ_kms": 4.761,
+      "v_esc_kms": 6.733,
+      "vtan_over_vesc": 0.721,
+      "is_bound_vr0": true,
+      "a_vr0_au": 40.85,
+      "q_vr0_au": 39.19,
+      "e_vr0": 0.0406,
+      "inc_deg": 20.96,
+      "bound_a_range": [
+        40.8,
+        215.0
+      ],
+      "bound_q_range": [
+        21.5,
+        39.2
+      ],
+      "bound_e_range": [
+        0.041,
+        0.9
+      ],
+      "bound_i_range": [
+        21.0,
+        21.0
+      ]
+    },
+    "leave_end_day_out": {},
+    "distant_l2_match": null,
+    "distant_l2_nearest_arcsec": 1686.7,
+    "skydex_v0_known": true,
+    "skydex_v0_hits": [
+      {
+        "file": "jwst-cosmos-web-75-moving-object.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=931.8\" (0.2588 deg) from (150.4807, 2.2555)"
+      }
+    ],
+    "orbitsift_known": false,
+    "simbad_static_2arcsec": 1,
+    "mpchecker_slow_4arcmin": [],
+    "fresh_lsdr10_clear": null
+  },
+  {
+    "id": "EUCLID-COSMOS-16",
+    "pointing": 2,
+    "n_vis": 16,
+    "comb_snr": 41.8,
+    "off_ctrl_snr": -0.4,
+    "I_E": 26.301,
+    "author_r_hel": 40.74,
+    "author_rms_mas": 116.5,
+    "indep_fit": {
+      "t0": 60640.1347,
+      "n_obs": 16,
+      "arc_days": 5.335,
+      "rms_nbody_mas": 116.5,
+      "rms_linear_mas": 1738.0,
+      "parallax_dchi2": 5980.4,
+      "parallax_sigma": 77.3,
+      "r_hel_au": 40.74,
+      "r_hel_err_au": 0.52,
+      "r_hel_1sig": [
+        40.21,
+        41.27
+      ],
+      "v_tan_kms": 5.026,
+      "v_circ_kms": 4.67,
+      "v_esc_kms": 6.604,
+      "vtan_over_vesc": 0.761,
+      "is_bound_vr0": true,
+      "a_vr0_au": 48.4,
+      "q_vr0_au": 40.74,
+      "e_vr0": 0.1583,
+      "inc_deg": 9.0,
+      "bound_a_range": [
+        48.4,
+        254.7
+      ],
+      "bound_q_range": [
+        24.8,
+        40.7
+      ],
+      "bound_e_range": [
+        0.158,
+        0.903
+      ],
+      "bound_i_range": [
+        9.0,
+        9.0
+      ]
+    },
+    "leave_end_day_out": {},
+    "distant_l2_match": null,
+    "distant_l2_nearest_arcsec": 1654.9,
+    "skydex_v0_known": true,
+    "skydex_v0_hits": [
+      {
+        "file": "jwst-cosmos-web-47-moving-object.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=1562.5\" (0.4340 deg) from (149.9737, 2.3930)"
+      },
+      {
+        "file": "jwst-cosmos-web-75-moving-object.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=983.1\" (0.2731 deg) from (150.4807, 2.2555)"
+      }
+    ],
+    "orbitsift_known": false,
+    "simbad_static_2arcsec": 1,
+    "mpchecker_slow_4arcmin": [],
+    "fresh_lsdr10_clear": null
+  },
+  {
+    "id": "EUCLID-COSMOS-17",
+    "pointing": 1,
+    "n_vis": 14,
+    "comb_snr": 75.8,
+    "off_ctrl_snr": -1.0,
+    "I_E": 26.572,
+    "author_r_hel": 38.73,
+    "author_rms_mas": 94.5,
+    "indep_fit": {
+      "t0": 60639.77564,
+      "n_obs": 14,
+      "arc_days": 5.341,
+      "rms_nbody_mas": 94.5,
+      "rms_linear_mas": 1882.1,
+      "parallax_dchi2": 9094.7,
+      "parallax_sigma": 95.4,
+      "r_hel_au": 38.73,
+      "r_hel_err_au": 0.4,
+      "r_hel_1sig": [
+        38.33,
+        39.14
+      ],
+      "v_tan_kms": 4.985,
+      "v_circ_kms": 4.789,
+      "v_esc_kms": 6.773,
+      "vtan_over_vesc": 0.736,
+      "is_bound_vr0": true,
+      "a_vr0_au": 42.27,
+      "q_vr0_au": 38.73,
+      "e_vr0": 0.0837,
+      "inc_deg": 25.28,
+      "bound_a_range": [
+        42.3,
+        222.5
+      ],
+      "bound_q_range": [
+        22.1,
+        38.7
+      ],
+      "bound_e_range": [
+        0.084,
+        0.901
+      ],
+      "bound_i_range": [
+        25.3,
+        25.3
+      ]
+    },
+    "leave_end_day_out": {},
+    "distant_l2_match": null,
+    "distant_l2_nearest_arcsec": 1194.4,
+    "skydex_v0_known": true,
+    "skydex_v0_hits": [
+      {
+        "file": "decam-cosmos-kbo1.md",
+        "status": "unknown",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=1567.6\" (0.4354 deg) from (149.9992, 2.0458)"
+      },
+      {
+        "file": "jwst-cosmos-web-47-moving-object.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=806.9\" (0.2241 deg) from (149.9737, 2.3930)"
+      },
+      {
+        "file": "roman-743841-jump-trail.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=937.9\" (0.2605 deg) from (149.9300, 2.2146)"
+      }
+    ],
+    "orbitsift_known": false,
+    "simbad_static_2arcsec": 0,
+    "mpchecker_slow_4arcmin": [],
+    "fresh_lsdr10_clear": null
+  },
+  {
+    "id": "EUCLID-COSMOS-18",
+    "pointing": 3,
+    "n_vis": 21,
+    "comb_snr": 59.4,
+    "off_ctrl_snr": null,
+    "I_E": 25.718,
+    "author_r_hel": 34.69,
+    "author_rms_mas": 72.5,
+    "indep_fit": {
+      "t0": 60639.98079,
+      "n_obs": 21,
+      "arc_days": 5.129,
+      "rms_nbody_mas": 72.5,
+      "rms_linear_mas": 1951.9,
+      "parallax_dchi2": 26774.4,
+      "parallax_sigma": 163.6,
+      "r_hel_au": 34.69,
+      "r_hel_err_au": 0.21,
+      "r_hel_1sig": [
+        34.48,
+        34.9
+      ],
+      "v_tan_kms": 5.271,
+      "v_circ_kms": 5.06,
+      "v_esc_kms": 7.156,
+      "vtan_over_vesc": 0.736,
+      "is_bound_vr0": true,
+      "a_vr0_au": 37.9,
+      "q_vr0_au": 34.69,
+      "e_vr0": 0.0848,
+      "inc_deg": 26.29,
+      "bound_a_range": [
+        37.9,
+        199.5
+      ],
+      "bound_q_range": [
+        19.8,
+        34.7
+      ],
+      "bound_e_range": [
+        0.085,
+        0.901
+      ],
+      "bound_i_range": [
+        26.3,
+        26.3
+      ]
+    },
+    "leave_end_day_out": {},
+    "distant_l2_match": null,
+    "distant_l2_nearest_arcsec": 1716.7,
+    "skydex_v0_known": true,
+    "skydex_v0_hits": [
+      {
+        "file": "cosmos2025-665004.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=237.5\" (0.0660 deg) from (150.1093, 2.2279)"
+      },
+      {
+        "file": "decam-cosmos-kbo1.md",
+        "status": "unknown",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=952.7\" (0.2646 deg) from (149.9992, 2.0458)"
+      },
+      {
+        "file": "jwst-cosmos-web-47-moving-object.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=844.2\" (0.2345 deg) from (149.9737, 2.3930)"
+      },
+      {
+        "file": "jwst-cosmos-web-75-moving-object.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=1091.2\" (0.3031 deg) from (150.4807, 2.2555)"
+      },
+      {
+        "file": "roman-743841-jump-trail.md",
+        "status": "candidate",
+        "match_type": "COORDS_CONE",
+        "detail": "sep=868.2\" (0.2412 deg) from (149.9300, 2.2146)"
+      }
+    ],
+    "orbitsift_known": false,
+    "simbad_static_2arcsec": 1,
+    "mpchecker_slow_4arcmin": [],
+    "fresh_lsdr10_clear": null
+  }
+]
